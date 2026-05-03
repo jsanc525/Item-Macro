@@ -1,4 +1,5 @@
 import {BaseSystem} from "./BaseSystem.mjs";
+import {BlackFlag} from "./handlers/BlackFlag.mjs";
 import {CyberpunkRedCore} from "./handlers/CyberpunkRedCore.mjs";
 import {Demonlord} from "./handlers/Demonlord.mjs";
 import {DND5e} from "./handlers/DND5e.mjs";
@@ -26,6 +27,7 @@ export class SystemManager {
    *
    */
   static #systemHandlers = [
+    BlackFlag,
     CyberpunkRedCore,
     Demonlord,
     DND5e,
@@ -83,5 +85,3 @@ export class SystemManager {
     return this.#instance;
   }
 }
-
-
